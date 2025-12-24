@@ -39,7 +39,7 @@ tree-sitter = { version = "0.25.10", optional = true }
 tree-sitter = "0.25.10"
 
 [build-dependencies]
-cc = "1.1.22"
+cc = "1.2"
 
 [[bin]]
 name = "benchmark"
